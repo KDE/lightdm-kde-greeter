@@ -36,6 +36,7 @@ target_link_libraries(lightdm-kde-greeter
   KF6::ConfigGui
   KF6::I18n
   KF6::NetworkManagerQt
+  KF6::PulseAudioQt
   Plasma::Plasma
   X11::X11
   Qt6::WaylandClientPrivate

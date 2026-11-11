@@ -74,6 +74,10 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     NetworkManagerQt
 )
 
+# KF6PulseAudioQt has its own versioning (1.x), so it cannot be found through
+# the KF6 supermodule with the 6.3.0 minimum version.
+find_package(KF6PulseAudioQt CONFIG REQUIRED)
+
 find_package(Plasma REQUIRED)
 
 find_package(Gettext REQUIRED)
