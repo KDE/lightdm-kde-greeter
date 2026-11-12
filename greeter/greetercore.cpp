@@ -43,6 +43,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 #include "greeterwrapper.h"
 #include "cursor.h"
 #include "keyboard/KeyboardModel.h"
+#include "volumecontroller.h"
 
 #include <config.h>
 
@@ -130,6 +131,7 @@ GreeterCore::GreeterCore(QQmlApplicationEngine &engine)
     engine.rootContext()->setContextProperty(QStringLiteral("defaultWallpaper"), QStringLiteral(GREETER_DEFAULT_WALLPAPER));
     engine.rootContext()->setContextProperty(QStringLiteral("localHostName"), QHostInfo::localHostName());
     engine.rootContext()->setContextProperty(QStringLiteral("isFallbackSession"), isFallbackSession);
+    engine.rootContext()->setContextProperty(QStringLiteral("volumeController"), new VolumeController(this));
 
     engine.load(source);
 

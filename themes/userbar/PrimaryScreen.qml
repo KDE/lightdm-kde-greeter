@@ -34,7 +34,7 @@ Item {
     readonly property int userReadTime: 48 // ms
 
     property var commonTabOrder: [
-        keyboardLayoutButton, sessionButton, connectionsButton,
+        keyboardLayoutButton, sessionButton, connectionsButton, volumeButton,
         suspendButton, hibernateButton, restartButton, shutdownButton,
         loginAsOtherButton,
         accessibilityButton, virtualKeyboardButton
@@ -884,7 +884,25 @@ Item {
                     centerPanelFocus.forceActiveFocus()
                 }
             }
-            KeyNavigation.left: sessionButton
+            KeyNavigation.right: volumeButton
+        }
+
+        VolumeControl {
+            id: volumeButton
+            objectName: "volumeButton"
+
+            onPopupHide: {
+                if (deactivatedViaKeyboard) {
+                    volumeButton.forceActiveFocus(Qt.TabFocus)
+                    deactivatedViaKeyboard = false
+                } else {
+                    centerPanelFocus.forceActiveFocus()
+                }
+            }
+
+            property int expandOrder: 1
+            expand: expandOrder > menuBar.expandOrder
+
             KeyNavigation.right: suspendButton
         }
 
@@ -896,7 +914,6 @@ Item {
             icon.name: "system-suspend"
             enabled: power.canSuspend
             onClicked: power.suspend()
-            KeyNavigation.left: connectionsButton
             KeyNavigation.right: hibernateButton
         }
 
