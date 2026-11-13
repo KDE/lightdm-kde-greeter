@@ -1,6 +1,5 @@
 /*
 This file is part of LightDM-KDE.
-import org.kde.plasma.components 3.0 as PlasmaComponents
 
 Copyright (C) 2026 Anton Golubev <golubevan@altlinux.org>
 
