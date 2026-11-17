@@ -304,6 +304,15 @@ Item {
         sessionButton.updateCurrentSession()
     }
 
+    function decideFocusOnPopupHide(button) {
+        if (button.deactivatedViaKeyboard) {
+            button.forceActiveFocus(Qt.TabFocus)
+            button.deactivatedViaKeyboard = false
+        } else {
+            centerPanelFocus.forceActiveFocus()
+        }
+    }
+
     Item {
         id: wholeScreen
         width: screen.width
@@ -836,14 +845,7 @@ Item {
             text: expand ? currentText() : ""
             property string extraTooltip: expand || currentText().length === 0 ? "" : " - " + currentText()
 
-            onPopupEnded: {
-                if (deactivatedViaKeyboard) {
-                    sessionButton.forceActiveFocus(Qt.TabFocus)
-                    deactivatedViaKeyboard = false
-                } else {
-                    centerPanelFocus.forceActiveFocus()
-                }
-            }
+            onPopupEnded: decideFocusOnPopupHide(this)
 
             function updateCurrentSession() {
                 setCurrentSession(usersList.currentItemSafe.usersession)
@@ -876,14 +878,8 @@ Item {
             property int expandOrder: 2
             expand: expandOrder > menuBar.expandOrder
 
-            onPopupHide: {
-                if (deactivatedViaKeyboard) {
-                    connectionsButton.forceActiveFocus(Qt.TabFocus)
-                    deactivatedViaKeyboard = false
-                } else {
-                    centerPanelFocus.forceActiveFocus()
-                }
-            }
+            onPopupHide: decideFocusOnPopupHide(this)
+
             KeyNavigation.right: volumeButton
         }
 
@@ -891,18 +887,10 @@ Item {
             id: volumeButton
             objectName: "volumeButton"
 
-            onPopupHide: {
-                if (deactivatedViaKeyboard) {
-                    volumeButton.forceActiveFocus(Qt.TabFocus)
-                    deactivatedViaKeyboard = false
-                } else {
-                    centerPanelFocus.forceActiveFocus()
-                }
-            }
-
             property int expandOrder: 1
             expand: expandOrder > menuBar.expandOrder
 
+            onPopupHide: decideFocusOnPopupHide(this)
             KeyNavigation.right: suspendButton
         }
 
