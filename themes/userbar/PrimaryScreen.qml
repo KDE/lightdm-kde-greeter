@@ -1023,4 +1023,21 @@ Item {
     }
 
     Keys.onEscapePressed: cancelInput()
+
+    component AppShortcut: Shortcut {
+        context: Qt.ApplicationShortcut
+    }
+
+    AppShortcut {
+        sequence: "Volume Up"
+        onActivated: volumeController.volume += 5
+    }
+    AppShortcut {
+        sequence: "Volume Down"
+        onActivated: volumeController.volume -= 5
+    }
+    AppShortcut {
+        sequence: "Volume Mute"
+        onActivated: volumeController.muted = !volumeController.muted
+    }
 }
