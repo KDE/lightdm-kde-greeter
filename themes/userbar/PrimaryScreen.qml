@@ -1030,14 +1030,23 @@ Item {
 
     AppShortcut {
         sequence: "Volume Up"
-        onActivated: volumeController.volume += 5
+        onActivated: {
+            volumeButton.showOsd()
+            volumeController.volume += 5
+        }
     }
     AppShortcut {
         sequence: "Volume Down"
-        onActivated: volumeController.volume -= 5
+        onActivated: {
+            volumeButton.showOsd()
+            volumeController.volume -= 5
+        }
     }
     AppShortcut {
         sequence: "Volume Mute"
-        onActivated: volumeController.muted = !volumeController.muted
+        onActivated: {
+            volumeButton.showOsd()
+            volumeController.muted = !volumeController.muted
+        }
     }
 }

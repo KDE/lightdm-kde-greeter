@@ -17,11 +17,23 @@ TooltipButton {
     icon.name: volumeController.muted ? "audio-volume-muted" : "audio-volume-high"
 
     property bool deactivatedViaKeyboard: false
+    property bool openedAsOsd: false
     property int gap: screen.padding
     property alias osdTime: osdTimer.interval
 
     onClicked: {
+        openedAsOsd = false
         popup.open()
+    }
+
+    function showOsd() {
+        if (!popup.visible) {
+            openedAsOsd = true
+            popup.open()
+            osdTimer.start()
+        } else if (openedAsOsd) {
+            osdTimer.restart()
+        }
     }
 
     function keyEvent(event) {
@@ -32,17 +44,34 @@ TooltipButton {
 
     signal popupHide()
 
+    Timer {
+        id: osdTimer
+        interval: 2000
+        onTriggered: popup.close()
+    }
+
     PC.Popup {
         id: popup
         objectName: "popup"
 
-        onOpened: volumeSlider.forceActiveFocus()
+        onOpened: {
+            if (!root.openedAsOsd) {
+                volumeSlider.forceActiveFocus()
+            }
+        }
 
         x: Math.min(0, parent.parent.width - parent.x - width)
         y: parent.height + gap
 
         closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutside
-        onAboutToHide: root.popupHide()
+
+        onAboutToHide: {
+            if (root.openedAsOsd) {
+                root.openedAsOsd = false
+            } else {
+                root.popupHide()
+            }
+        }
 
         Row {
             id: contentRow
