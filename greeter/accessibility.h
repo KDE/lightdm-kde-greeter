@@ -36,6 +36,8 @@ public:
     bool isScreenReaderActive() { return m_screenReaderActive; }
     void setScreenReaderActive(bool active);
 
+    Q_INVOKABLE void announce(QObject *target, const QString &message);
+
 private:
     void reportScreenReaderActive(bool active, bool force = false);
 

@@ -13,6 +13,8 @@ import org.kde.plasma.components 3.0 as PC
 TooltipButton {
     id: root
 
+    required property var backend
+
     caption: i18nc("Label for the volume control button", "Volume")
     icon.name: {
         if (volumeController.muted) return "audio-volume-muted"
@@ -38,6 +40,30 @@ TooltipButton {
             osdTimer.start()
         } else if (openedAsOsd) {
             osdTimer.restart()
+        }
+    }
+
+    Connections {
+        target: volumeController
+
+        function onVolumeChanged() {
+            if (root.openedAsOsd && !volumeController.muted) {
+                const msg = i18nc(
+                    "This text is not displayed on screen - it is sent to the screen reader when volume is changed using a media key.",
+                    "Volume %1%"
+                ).arg(volumeController.volume)
+
+                backend.announce(root, msg)
+            }
+        }
+
+        function onMutedChanged() {
+            if (root.openedAsOsd && !volumeController.muted) {
+                backend.announce(root, i18nc(
+                    "This text is not displayed on screen - it is sent to the screen reader when unmuted using a media key.",
+                    "Unmuted, volume %1%"
+                ).arg(volumeController.volume))
+            }
         }
     }
 

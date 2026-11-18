@@ -17,6 +17,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
     #include "mock_qdbus.h"
 #endif
 
+#include <QAccessible>
 #include <QLoggingCategory>
 
 #define TRANSLATION_DOMAIN "lightdm_kde_greeter"
@@ -48,6 +49,20 @@ void Accessibility::setScreenReaderActive(bool active)
     if (m_screenReaderActive == active) return;
 
     active ? enableScreenReader() : disableScreenReader();
+}
+
+void Accessibility::announce(QObject *target, const QString &message)
+{
+#if QT_VERSION >= QT_VERSION_CHECK(6, 8, 0)
+
+    if (!m_screenReaderActive || !target || message.isEmpty() || !QAccessible::isActive()) {
+        return;
+    }
+
+    QAccessibleAnnouncementEvent event(target, message);
+    QAccessible::updateAccessibility(&event);
+
+#endif
 }
 
 void Accessibility::reportScreenReaderActive(bool active, bool force)

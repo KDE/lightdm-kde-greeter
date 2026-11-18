@@ -887,6 +887,8 @@ Item {
             id: volumeButton
             objectName: "volumeButton"
 
+            backend: greeter.accessibility
+
             property int expandOrder: 1
             expand: expandOrder > menuBar.expandOrder
 
