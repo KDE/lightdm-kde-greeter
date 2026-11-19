@@ -14,7 +14,12 @@ TooltipButton {
     id: root
 
     caption: i18nc("Label for the volume control button", "Volume")
-    icon.name: volumeController.muted ? "audio-volume-muted" : "audio-volume-high"
+    icon.name: {
+        if (volumeController.muted) return "audio-volume-muted"
+        if (volumeController.volume < 30) return "audio-volume-low"
+        if (volumeController.volume < 80) return "audio-volume-medium"
+        return "audio-volume-high"
+    }
 
     property bool deactivatedViaKeyboard: false
     property bool openedAsOsd: false
