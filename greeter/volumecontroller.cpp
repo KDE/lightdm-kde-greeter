@@ -40,9 +40,13 @@ void VolumeController::setVolume(int percent)
     }
     percent = qBound(0, percent, 100);
     const qint64 volume = qRound(static_cast<double>(PA_VOLUME_NORM) * percent / 100.0);
-    m_sink->setVolume(volume);
-    if (percent > 0 && m_sink->isMuted()) {
+
+    if (m_sink->volume() == volume && percent == 100) {
+        // If mute is active at 100% volume and we press volume up, no volume
+        // level change event occurs, but we still want mute to be disabled.
         m_sink->setMuted(false);
+    } else {
+        m_sink->setVolume(volume);
     }
 }
 
@@ -112,6 +116,14 @@ void VolumeController::detachFromSink()
 void VolumeController::onSinkVolumeChanged()
 {
     Q_EMIT volumeChanged(volume());
+
+    // Call setMuted in the callback to avoid races between volumeChanged and
+    // mutedChanged when mute changes due to volume sets to and from 0
+    if (volume() > 0 && m_sink->isMuted()) {
+        m_sink->setMuted(false);
+    } else if (volume() == 0) {
+        m_sink->setMuted(true);
+    }
 }
 
 void VolumeController::onSinkMutedChanged()
