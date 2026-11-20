@@ -11,6 +11,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "tst_Accessibility.h"
 #include "tst_GreeterWrapper.h"
+#include "tst_VolumeController.h"
 
 int main(int argc, char *argv[])
 {
@@ -25,6 +26,11 @@ int main(int argc, char *argv[])
 
     TestGreeterWrapperHistory testGreeterWrapper;
     result = QTest::qExec(&testGreeterWrapper, argc, argv);
+
+    if (result != 0) return result;
+
+    TestVolumeController testVolumeController;
+    result = QTest::qExec(&testVolumeController, argc, argv);
 
     return result;
 }

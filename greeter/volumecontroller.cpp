@@ -8,9 +8,13 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "volumecontroller.h"
 
-#include <PulseAudioQt/Context>
-#include <PulseAudioQt/Server>
-#include <PulseAudioQt/Sink>
+#ifndef MOCK_INCLUDES
+    #include <PulseAudioQt/Context>
+    #include <PulseAudioQt/Server>
+    #include <PulseAudioQt/Sink>
+#else
+    #include "mock_pulseaudioqt.h"
+#endif
 
 #include <pulse/volume.h>
 

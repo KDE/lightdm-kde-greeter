@@ -28,10 +28,13 @@ add_executable(testCpp
     testCpp.cpp
     tst_Accessibility.cpp
     tst_GreeterWrapper.cpp
+    tst_VolumeController.cpp
     mock_qdbus.h
     mock_qlightdmgreeter.h
+    mock_pulseaudioqt.h
     ${CMAKE_SOURCE_DIR}/greeter/accessibility.cpp
     ${CMAKE_SOURCE_DIR}/greeter/greeterwrapper.cpp
+    ${CMAKE_SOURCE_DIR}/greeter/volumecontroller.cpp
 )
 
 target_link_libraries(testCpp
