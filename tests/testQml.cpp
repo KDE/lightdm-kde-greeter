@@ -18,8 +18,12 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "connectionenum.h"
 #include "mock_accessibilitybackend.h"
+#include "mock_pulseaudioqt.h"
 #include "mock_qdbus.h"
 #include "greeterwrapper.h"
+#include "volumecontroller.h"
+
+#include <pulse/volume.h>
 
 using namespace Qt::StringLiterals;
 
@@ -65,6 +69,7 @@ public Q_SLOTS:
 
     void cleanupTestCase()
     {
+        teardownVolume();
         qunsetenv("XDG_CONFIG_HOME");
         QStandardPaths::setTestModeEnabled(false);
         if (!m_tempDir.isEmpty()) {
@@ -113,11 +118,57 @@ public:
         m_engine->rootContext()->setContextProperty(u"greeter"_s, m_greeter);
     }
 
+    void clearSink(PulseAudioQt::Server *server) {
+        if (!server) return;
+        if (auto *prevSink = server->defaultSink()) {
+            server->setDefaultSink(nullptr);
+            delete prevSink;
+        }
+    }
+
+    Q_INVOKABLE void setupVolume()
+    {
+        if (!m_volume) {
+            m_volume = new VolumeController(this);
+            m_engine->rootContext()->setContextProperty(u"volumeController"_s, m_volume);
+        }
+        auto *context = PulseAudioQt::Context::instance();
+        auto *server = context->server();
+        clearSink(server);
+        context->setState(PulseAudioQt::Context::State::Ready);
+        auto *sink = new PulseAudioQt::Sink(server);
+        auto defaultPercent = 50;
+        sink->setVolume(qRound(static_cast<double>(PA_VOLUME_NORM) * defaultPercent / 100.0));
+        server->setDefaultSink(sink);
+    }
+
+    Q_INVOKABLE void teardownVolume()
+    {
+        auto *context = PulseAudioQt::Context::instance();
+        clearSink(context->server());
+        context->setState(PulseAudioQt::Context::State::Unconnected);
+    }
+
+    Q_INVOKABLE void changeVolume(int percent)
+    {
+        auto *sink = PulseAudioQt::Context::instance()->server()->defaultSink();
+        if (!sink) return;
+        sink->setVolume(qRound(static_cast<double>(PA_VOLUME_NORM) * percent / 100.0));
+    }
+
+    Q_INVOKABLE void changeMuted(bool muted)
+    {
+        auto *sink = PulseAudioQt::Context::instance()->server()->defaultSink();
+        if (!sink) return;
+        sink->setMuted(muted);
+    }
+
 private:
     QString m_tempDir;
     MockBackend m_backend;
     QQmlEngine *m_engine = nullptr;
     GreeterWrapper *m_greeter = nullptr;
+    VolumeController *m_volume = nullptr;
 };
 
 QUICK_TEST_MAIN_WITH_SETUP(testQml, Setup)

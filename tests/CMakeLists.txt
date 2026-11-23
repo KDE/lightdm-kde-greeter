@@ -6,9 +6,11 @@ add_executable(testQml
     mock_accessibilitybackend.h
     mock_qlightdmgreeter.h
     mock_qdbus.h
+    mock_pulseaudioqt.h
     ${CMAKE_SOURCE_DIR}/greeter/connectionenum.h
     ${CMAKE_SOURCE_DIR}/greeter/greeterwrapper.cpp
     ${CMAKE_SOURCE_DIR}/greeter/accessibility.cpp
+    ${CMAKE_SOURCE_DIR}/greeter/volumecontroller.cpp
 )
 add_test(NAME testQml COMMAND testQml -platform offscreen -input ${CMAKE_SOURCE_DIR}/tests)
 
