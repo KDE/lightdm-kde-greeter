@@ -76,13 +76,16 @@ Item {
         id: primary
         parent: screenManager.activeScreen && screenManager.activeScreen.loader.item.crop
         anchors.fill: parent
-        Keys.onPressed: (event) => {
-            if (event.key == Qt.Key_F1 || event.key == Qt.Key_P && (event.modifiers & Qt.MetaModifier)) {
-                screenManager.nextActiveScreen()
-            }
-            if (event.key == Qt.Key_F10) {
-                showDebugInfo = !showDebugInfo
-            }
-        }
+    }
+
+    Shortcut {
+        context: Qt.ApplicationShortcut
+        sequences: [ "F1", "Meta+P" ]
+        onActivated: screenManager.nextActiveScreen()
+    }
+    Shortcut {
+        context: Qt.ApplicationShortcut
+        sequence: "F10"
+        onActivated: showDebugInfo = !showDebugInfo
     }
 }
