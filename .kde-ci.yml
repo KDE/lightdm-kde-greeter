@@ -18,6 +18,7 @@ Dependencies:
     'frameworks/kservice': '@latest-kf6'
     'frameworks/networkmanager-qt': '@latest-kf6'
     'plasma/libplasma': '@latest-kf6'
+    'libraries/pulseaudio-qt': '@latest-kf6'
 
     # for tests
     'plasma/plasma-workspace': '@latest-kf6'
