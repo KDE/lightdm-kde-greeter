@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 01:04+0000\n"
-"PO-Revision-Date: 2026-01-05 17:35+0200\n"
+"PO-Revision-Date: 2026-11-06 19:41+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -22,7 +22,7 @@ msgstr ""
 #, kde-format
 msgctxt "Button to enable/disable screen reader"
 msgid "Screen Reader"
-msgstr ""
+msgstr "Näyttölukija"
 
 #: config.qml:37
 #, kde-format
@@ -198,7 +198,7 @@ msgstr "Sammuta"
 #, kde-format
 msgctxt "Button to show/hide accessibility menu"
 msgid "Accessibility"
-msgstr ""
+msgstr "Esteettömyys"
 
 #: PrimaryScreen.qml:977
 #, kde-format
