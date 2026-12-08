@@ -39,6 +39,7 @@ Name[sr@latin]=KDE pozdravni dijalog za LightDM
 Name[sv]=LightDM KDE-hälsningsprogram
 Name[tr]=LightDM KDE Karşılayıcısı
 Name[uk]=Засіб вітання KDE LightDM
+Name[uz]=LightDM KDE kiriş ekrani
 Name[zh_CN]=LightDM KDE 欢迎屏幕
 Name[zh_TW]=LightDM KDE Greeter
 Comment=This runs the KDE greeter, it should only be run from LightDM
@@ -78,6 +79,7 @@ Comment[sr@latin]=Pokreće KDE pozdravni dijalog, treba da se pokreće samo iz L
 Comment[sv]=Det här kör KDE:s hälsningsprogram, det ska bara köras från LightDM
 Comment[tr]=Bu, KDE karşılayıcısını çalıştırır; yalnızca LightDM üzerinden çalıştırılmalıdır
 Comment[uk]=Запускає засіб вітання KDE, слід запускати лише з LightDM
+Comment[uz]=Bu KDE kiriş ekranini işga tuşiradi, u faqat LightDMʼdan işga tuşirilişi kerak
 Comment[zh_CN]=用于启动 KDE Greeter，只应从 LightDM 启动
 Comment[zh_TW]=這會執行 KDE Greeter，它只適合從 LightDM 執行
 Exec=env QT_WAYLAND_SHELL_INTEGRATION=layer-shell /usr/bin/kwin_wayland_wrapper --locale1 --no-lockscreen --no-global-shortcuts --no-kactivities --exit-with-session /usr/sbin/lightdm-kde-greeter
