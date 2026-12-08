@@ -1,0 +1,142 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: lightdm_kde_greeter\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: ../themes/components/Battery.qml:42
+#, kde-format
+msgid "%1%"
+msgstr "%1%"
+
+#: ../themes/components/Battery.qml:43
+#, kde-format
+msgid "Battery at %1%"
+msgstr "Batareya: %1%"
+
+#: accessibility.cpp:76
+#, kde-format
+msgid "Screen reading service failed to start."
+msgstr "Ekranni öqiş xizmati işga tuşmadi."
+
+#: accessibility.cpp:166
+#, kde-format
+msgid "Screen reading service not found."
+msgstr "Ekranni öqiş xizmati topilmadi."
+
+#: connectionsmodel.cpp:146
+#, kde-format
+msgid "VPN connection deactivated."
+msgstr "VPN ulanişi öçirildi."
+
+#: connectionsmodel.cpp:148
+#, kde-format
+msgid ""
+"VPN connection was deactivated because the device it was using was "
+"disconnected."
+msgstr "VPN ulanişi öçirildi, çunki u foydalanayotgan qurilma uzildi."
+
+#: connectionsmodel.cpp:150
+#, kde-format
+msgid "The service providing the VPN connection was stopped."
+msgstr "VPN ulanişini taʼminlovçi xizmat töxtatildi."
+
+#: connectionsmodel.cpp:152
+#, kde-format
+msgid "The IP config of the VPN connection was invalid."
+msgstr "VPN ulanişining IP konfiguratsiyasi notöğri."
+
+#: connectionsmodel.cpp:154
+#, kde-format
+msgid "The connection attempt to the VPN service timed out."
+msgstr "VPN xizmatiga ulanişga uriniş vaqti tugadi."
+
+#: connectionsmodel.cpp:156
+#, kde-format
+msgid ""
+"A timeout occurred while starting the service providing the VPN connection."
+msgstr "VPN ulanişini taʼminlovçi xizmatni işga tuşirişda kutiş vaqti tugadi."
+
+#: connectionsmodel.cpp:158
+#, kde-format
+msgid "Starting the service providing the VPN connection failed."
+msgstr "VPN ulanişini taʼminlovçi xizmatni işga tuşirib bölmadi."
+
+#: connectionsmodel.cpp:160
+#, kde-format
+msgid "Necessary secrets for the VPN connection were not provided."
+msgstr "VPN ulanişi uçun zarur maxfiy maʼlumotlar taqdim etilmadi."
+
+#: connectionsmodel.cpp:162
+#, kde-format
+msgid "Authentication to the VPN server failed."
+msgstr "VPN serveriga autentifikatsiya muvaffaqiyatsiz böldi."
+
+#: connectionsmodel.cpp:164
+#, kde-format
+msgid "The connection was deleted."
+msgstr "Ulaniş öçirildi."
+
+#: connectionsmodel.cpp:580
+#, kde-format
+msgid "No connection"
+msgstr "Ulaniş yöq"
+
+#: main.cpp:173
+#, kde-format
+msgid "LightDM KDE Greeter"
+msgstr "LightDM KDE kiriş ekrani"
+
+#: main.cpp:175
+#, kde-format
+msgid "Login screen using the LightDM framework"
+msgstr "LightDM freymvorkidan foydalanuvçi kiriş ekrani"
+
+#: nmsecretagent.cpp:79
+#, kde-format
+msgid "Password"
+msgstr "Parol"
+
+#: nmsecretagent.cpp:80
+#, kde-format
+msgid "Certificate password"
+msgstr "Sertifikat paroli"
+
+#: nmsecretagent.cpp:81
+#, kde-format
+msgid "HTTP proxy password"
+msgstr "HTTP proksi paroli"
+
+#: sessionsmodel.cpp:55
+#, kde-format
+msgid "Previously Used Session"
+msgstr "Avval işlatilgan seans"
+
+#: usersmodel.cpp:34
+#, kde-format
+msgid "Guest"
+msgstr "Mehmon"

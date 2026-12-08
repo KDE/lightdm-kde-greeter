@@ -1,0 +1,205 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lightdm_theme_userbar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: AccessibilityButton.qml:41
+#, kde-format
+msgctxt "Button to enable/disable screen reader"
+msgid "Screen Reader"
+msgstr "Ekran öquvçi"
+
+#: config.qml:37
+#, kde-format
+msgid "Background image:"
+msgstr "Orqa fon rasmi:"
+
+#: NetworkWidget.qml:24
+#, kde-format
+msgid "The connection will be active only on the login screen."
+msgstr "Ulaniş faqat kiriş ekranida faol böladi."
+
+#: NetworkWidget.qml:61
+#, kde-format
+msgid "Disconnect from %1 ?"
+msgstr "%1 dan uzilasizmi?"
+
+#: NetworkWidget.qml:64
+#, kde-format
+msgid "Abort connecting to %1 ?"
+msgstr "%1 ga ulanişni töxtatasizmi?"
+
+#: NetworkWidget.qml:68
+#, kde-format
+msgid "Connect to %1 ?"
+msgstr "%1 ga ulanasizmi?"
+
+#: NetworkWidget.qml:72
+#, kde-format
+msgid "Connect to an insecure access point %1 ?"
+msgstr "Himoyalanmagan %1 kiriş nuqtasiga ulanasizmi?"
+
+#: NetworkWidget.qml:77
+#, kde-format
+msgid "Enter the password to connect to %1"
+msgstr "%1 ga ulaniş uçun parolni kiriting"
+
+#: NetworkWidget.qml:82
+#, kde-format
+msgid "Enter login and password to connect to %1"
+msgstr "%1 ga ulaniş uçun login va parolni kiriting"
+
+#: NetworkWidget.qml:86 NetworkWidget.qml:92
+#, kde-format
+msgid "%1: Connection error, try again."
+msgstr "%1: Ulaniş xatoligi, qayta urinib köring."
+
+#: NetworkWidget.qml:97
+#, kde-format
+msgid "Provide the secrets to connect to %1:"
+msgstr "%1 ga ulaniş uçun maxfiy maʼlumotlarni kiriting:"
+
+#: NetworkWidget.qml:101
+#, kde-format
+msgid "The security protocol is not supported for %1"
+msgstr "%1 uçun xavfsizlik protokoli qöllab-quvvatlanmaydi"
+
+#: NetworkWidget.qml:104 NetworkWidget.qml:108
+#, kde-format
+msgid "Failed to connect to %1"
+msgstr "%1 ga ulanib bölmadi"
+
+#: NetworkWidget.qml:112
+#, kde-format
+msgid "Error: Can't find access point %1"
+msgstr "Xatolik: %1 kiriş nuqtasi topilmadi"
+
+#: NetworkWidget.qml:440
+#, kde-format
+msgid "Login"
+msgstr "Kiriş"
+
+#: NetworkWidget.qml:455
+#, kde-format
+msgid "Password"
+msgstr "Parol"
+
+#: NetworkWidget.qml:507
+#, kde-format
+msgid "Disable wireless"
+msgstr "Simsiz tarmoqni öçiriş"
+
+#: NetworkWidget.qml:507
+#, kde-format
+msgid "Enable wireless"
+msgstr "Simsiz tarmoqni yoqiş"
+
+#: NetworkWidget.qml:508 NetworkWidget.qml:549
+#, kde-format
+msgid "Action prohibited"
+msgstr "Amal taqiqlangan"
+
+#: NetworkWidget.qml:548
+#, kde-format
+msgid "Disable networking"
+msgstr "Tarmoqni öçiriş"
+
+#: NetworkWidget.qml:548
+#, kde-format
+msgid "Enable networking"
+msgstr "Tarmoqni yoqiş"
+
+#: OtherScreen.qml:27
+#, kde-format
+msgid "Press %1 to change the primary screen"
+msgstr "Asosiy ekranni özgartiriş uçun %1 ni bosing"
+
+#: PrimaryScreen.qml:64
+#, kde-format
+msgid "A fallback version of the login screen is running"
+msgstr "Kiriş ekranining zaxira versiyasi işlamoqda"
+
+#: PrimaryScreen.qml:93
+#, kde-format
+msgid "Login failed"
+msgstr "Kiriş amalga oşmadi"
+
+#: PrimaryScreen.qml:590
+#, kde-format
+msgid "Caps Lock is on"
+msgstr "Caps Lock yoqilgan"
+
+#: PrimaryScreen.qml:593
+#, kde-format
+msgid "Num Lock is on"
+msgstr "Num Lock yoqilgan"
+
+#: PrimaryScreen.qml:596
+#, kde-format
+msgid "Caps Lock and Num Lock is on"
+msgstr "Caps Lock va Num Lock yoqilgan"
+
+#: PrimaryScreen.qml:609
+#, kde-format
+msgid "Log in"
+msgstr "Kiriş"
+
+#: PrimaryScreen.qml:628
+#, kde-format
+msgid "Log in as another user"
+msgstr "Boşqa foydalanuvçi sifatida kiriş"
+
+#: PrimaryScreen.qml:821
+#, kde-format
+msgid "Keyboard layout"
+msgstr "Klaviatura tartibi"
+
+#: PrimaryScreen.qml:866
+#, kde-format
+msgid "Desktop session"
+msgstr "Iş stoli seansi"
+
+#: PrimaryScreen.qml:893
+#, kde-format
+msgid "Suspend"
+msgstr "Kutiş rejimiga ötkaziş"
+
+#: PrimaryScreen.qml:905
+#, kde-format
+msgid "Hibernate"
+msgstr "Gibernatsiya"
+
+#: PrimaryScreen.qml:918
+#, kde-format
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#: PrimaryScreen.qml:930
+#, kde-format
+msgid "Shutdown"
+msgstr "Öçiriş"
+
+#: PrimaryScreen.qml:967
+#, kde-format
+msgctxt "Button to show/hide accessibility menu"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: PrimaryScreen.qml:977
+#, kde-format
+msgctxt "Button to show/hide virtual keyboard"
+msgid "Virtual Keyboard"
+msgstr "Virtual klaviatura"
