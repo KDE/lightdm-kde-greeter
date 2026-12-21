@@ -21,6 +21,17 @@ public:
         , m_keystate(keystate)
     {}
 
+    ~WaylandKeyboardListener() override
+    {
+        if (!isInitialized())
+            return;
+        if (version() >= WL_KEYBOARD_RELEASE_SINCE_VERSION) {
+            release();
+        } else {
+            wl_proxy_destroy(reinterpret_cast<struct wl_proxy *>(object()));
+        }
+    }
+
 private:
     void keyboard_modifiers(uint32_t /*serial*/, uint32_t /*mods_depressed*/, uint32_t /*mods_latched*/, uint32_t mods_locked, uint32_t /*group*/) override
     {
@@ -41,13 +52,28 @@ public:
         , m_keystate(keystate)
     {}
 
+    ~WaylandSeatListener() override
+    {
+        m_keyListener.reset();
+        if (!isInitialized()) {
+            return;
+        }
+        if (version() >= WL_SEAT_RELEASE_SINCE_VERSION) {
+            release();
+        } else {
+            wl_proxy_destroy(reinterpret_cast<struct wl_proxy *>(object()));
+        }
+    }
+
 private:
     void seat_capabilities(uint32_t capabilities) override
     {
         if (capabilities & wl_seat::capability::capability_keyboard) {
-            m_keyListener.reset(new WaylandKeyboardListener(get_keyboard(), m_keystate));
+            if (!m_keyListener)
+                m_keyListener.reset(new WaylandKeyboardListener(get_keyboard(), m_keystate));
         } else {
             qCWarning(lc,) << "Seat does not have a keyboard in capabilities, won't be able to listen";
+            m_keyListener.reset();
         }
     }
     std::unique_ptr<WaylandKeyboardListener> m_keyListener;
@@ -61,6 +87,16 @@ public:
         : QtWayland::wl_registry(registry)
         , m_keystate(keystate)
     {}
+
+    ~WaylandRegistryListener() override
+    {
+        m_seat.reset();
+        if (!isInitialized()) {
+            return;
+        }
+        // wl_registry has no release request; just drop the proxy
+        wl_proxy_destroy(reinterpret_cast<struct wl_proxy *>(object()));
+    }
 
 private:
     void registry_global(uint32_t name, const QString &interface, uint32_t version) override
