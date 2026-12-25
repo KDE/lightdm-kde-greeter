@@ -274,5 +274,3 @@ void TestAccessibility::testNoScreenReaderInSystem()
     // error sent to user
     QCOMPARE(errorSpy.count(), 1);
 }
-
-#include "tst_Accessibility.moc"

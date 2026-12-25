@@ -230,5 +230,3 @@ void TestGreeterWrapperHistory::testGuestLoginName()
     GreeterWrapper greeter;
     QCOMPARE(greeter.guestLoginName(), u"*guest"_s);
 }
-
-#include "tst_GreeterWrapper.moc"
