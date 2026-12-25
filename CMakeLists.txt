@@ -94,7 +94,6 @@ add_subdirectory(kcm)
 add_subdirectory(themes)
 add_subdirectory(tests)
 
-find_package(KF6I18n CONFIG REQUIRED)
 ki18n_install(po)
 
 # Display feature summary
