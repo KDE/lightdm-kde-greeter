@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the lightdm-kde-greeter package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2024-10-29 20:03+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,7 +32,7 @@ msgstr "toms.trasuns@posteo.net"
 #: lightdmkcm.cpp:85
 #, kde-format
 msgid "Access denied"
-msgstr "Piekļuve atteikta"
+msgstr "Piekļuve liegta"
 
 #: lightdmkcm.cpp:140
 #, kde-format
@@ -56,7 +57,7 @@ msgstr "Atlasīt attēlu"
 #: ui/main.qml:146
 #, kde-format
 msgid "Theme changes will be lost"
-msgstr "Motīva izmaiņas būs zudušas"
+msgstr "Motīva izmaiņas tiks zaudētas"
 
 #: ui/main.qml:209
 #, kde-format
@@ -76,12 +77,12 @@ msgstr "Apraksts:"
 #: ui/main.qml:279
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: ui/main.qml:296
 #, kde-format
 msgid "Automatically log in:"
-msgstr "Automātiski ierakstīties:"
+msgstr "Automātiski pierakstīties:"
 
 #: ui/main.qml:314
 #, kde-format
@@ -97,7 +98,7 @@ msgstr "s"
 #: ui/main.qml:344
 #, kde-format
 msgid "As user:"
-msgstr "Kā lietotājam:"
+msgstr "Kā lietotājs:"
 
 #: ui/main.qml:359
 #, kde-format

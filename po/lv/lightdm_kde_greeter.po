@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the lightdm-kde-greeter package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 01:04+0000\n"
-"PO-Revision-Date: 2026-11-24 15:08+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -41,12 +42,12 @@ msgstr "Baterijas līmenis: %1 %"
 #: accessibility.cpp:76
 #, kde-format
 msgid "Screen reading service failed to start."
-msgstr "Ekrāna lasīšanas servisa iedarbināšana neizdevās."
+msgstr "Neizdevās palaist ekrāna lasīšanas pakalpojumu."
 
 #: accessibility.cpp:166
 #, kde-format
 msgid "Screen reading service not found."
-msgstr "Ekrāna lasīšanas serviss nav atrasts."
+msgstr "Ekrāna lasīšanas pakalpojums nav atrasts."
 
 #: connectionsmodel.cpp:146
 #, kde-format
@@ -64,7 +65,7 @@ msgstr ""
 #: connectionsmodel.cpp:150
 #, kde-format
 msgid "The service providing the VPN connection was stopped."
-msgstr "Ir apturēts serviss, kas nodrošina VPN savienojumu."
+msgstr "Ir apturēts pakalpojums, kas nodrošina VPN savienojumu."
 
 #: connectionsmodel.cpp:152
 #, kde-format
@@ -74,18 +75,18 @@ msgstr "VPN savienojuma IP konfigurācija ir nederīga."
 #: connectionsmodel.cpp:154
 #, kde-format
 msgid "The connection attempt to the VPN service timed out."
-msgstr "Savienojuma mēģinājumam ar VPN servisu iestājās noildze."
+msgstr "Savienojuma mēģinājumam ar VPN pakalpojumu iestājās noildze."
 
 #: connectionsmodel.cpp:156
 #, kde-format
 msgid ""
 "A timeout occurred while starting the service providing the VPN connection."
-msgstr "Iestājās noildze, ieslēdzot servisu, kas nodrošina VPN savienojumu."
+msgstr "Iestājās noildze, palaižot pakalpojumu, kas nodrošina VPN savienojumu."
 
 #: connectionsmodel.cpp:158
 #, kde-format
 msgid "Starting the service providing the VPN connection failed."
-msgstr "Kļūda, sākot servisu, kas nodrošina VPN savienojumu."
+msgstr "Neizdevās palaist pakalpojumu, kas nodrošina VPN savienojumu."
 
 #: connectionsmodel.cpp:160
 #, kde-format
@@ -115,7 +116,7 @@ msgstr "„LightDM“ KDE sveicējs"
 #: main.cpp:175
 #, kde-format
 msgid "Login screen using the LightDM framework"
-msgstr "Ierakstīšanās ekrāns, izmantojot „LightDM“ satvaru"
+msgstr "Pierakstīšanās ekrāns, izmantojot „LightDM“ ietvaru"
 
 #: nmsecretagent.cpp:79
 #, kde-format
