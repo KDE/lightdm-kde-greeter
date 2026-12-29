@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-29 01:01+0000\n"
 "PO-Revision-Date: 2024-06-05 19:23\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -38,12 +38,12 @@ msgstr "%1%"
 msgid "Battery at %1%"
 msgstr "电量 %1%"
 
-#: accessibility.cpp:76
+#: accessibility.cpp:91
 #, kde-format
 msgid "Screen reading service failed to start."
 msgstr "屏幕阅读服务启动失败。"
 
-#: accessibility.cpp:166
+#: accessibility.cpp:181
 #, kde-format
 msgid "Screen reading service not found."
 msgstr "找不到屏幕阅读服务。"

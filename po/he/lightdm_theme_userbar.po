@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-29 01:01+0000\n"
 "PO-Revision-Date: 2026-10-16 15:05+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -18,7 +18,7 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: AccessibilityButton.qml:41
+#: AccessibilityButton.qml:40
 #, kde-format
 msgctxt "Button to enable/disable screen reader"
 msgid "Screen Reader"
@@ -139,69 +139,103 @@ msgstr "רצה גרסת נסיגה של מסך הכניסה"
 msgid "Login failed"
 msgstr "הכניסה נכשלה"
 
-#: PrimaryScreen.qml:590
+#: PrimaryScreen.qml:599
 #, kde-format
 msgid "Caps Lock is on"
 msgstr "Caps Lock דולק"
 
-#: PrimaryScreen.qml:593
+#: PrimaryScreen.qml:602
 #, kde-format
 msgid "Num Lock is on"
 msgstr "Num Lock דולק"
 
-#: PrimaryScreen.qml:596
+#: PrimaryScreen.qml:605
 #, kde-format
 msgid "Caps Lock and Num Lock is on"
 msgstr "Caps Lock ו־Num Lock דולקים"
 
-#: PrimaryScreen.qml:609
+#: PrimaryScreen.qml:618
 #, kde-format
 msgid "Log in"
 msgstr "כניסה"
 
-#: PrimaryScreen.qml:628
+#: PrimaryScreen.qml:637
 #, kde-format
 msgid "Log in as another user"
 msgstr "כניסה כמשתמש אחר"
 
-#: PrimaryScreen.qml:821
+#: PrimaryScreen.qml:830
 #, kde-format
 msgid "Keyboard layout"
 msgstr "פריסת מקלדת"
 
-#: PrimaryScreen.qml:866
+#: PrimaryScreen.qml:868
 #, kde-format
 msgid "Desktop session"
 msgstr "הפעלת שולחן עבודה"
 
-#: PrimaryScreen.qml:893
+#: PrimaryScreen.qml:901
 #, kde-format
 msgid "Suspend"
 msgstr "השהיה"
 
-#: PrimaryScreen.qml:905
+#: PrimaryScreen.qml:912
 #, kde-format
 msgid "Hibernate"
 msgstr "הרדמה"
 
-#: PrimaryScreen.qml:918
+#: PrimaryScreen.qml:925
 #, kde-format
 msgid "Restart"
 msgstr "הפעלה מחדש"
 
-#: PrimaryScreen.qml:930
+#: PrimaryScreen.qml:937
 #, kde-format
 msgid "Shutdown"
 msgstr "כיבוי"
 
-#: PrimaryScreen.qml:967
+#: PrimaryScreen.qml:974
 #, kde-format
 msgctxt "Button to show/hide accessibility menu"
 msgid "Accessibility"
 msgstr "נגישות"
 
-#: PrimaryScreen.qml:977
+#: PrimaryScreen.qml:984
 #, kde-format
 msgctxt "Button to show/hide virtual keyboard"
 msgid "Virtual Keyboard"
 msgstr "מקלדת וירטואלית"
+
+#: VolumeControl.qml:18
+#, kde-format
+msgctxt "Label for the volume control button"
+msgid "Volume"
+msgstr ""
+
+#: VolumeControl.qml:53
+#, kde-format
+msgctxt ""
+"This text is not displayed on screen - it is sent to the screen reader when "
+"volume is changed using a media key."
+msgid "Volume %1%"
+msgstr ""
+
+#: VolumeControl.qml:64
+#, kde-format
+msgctxt ""
+"This text is not displayed on screen - it is sent to the screen reader when "
+"unmuted using a media key."
+msgid "Unmuted, volume %1%"
+msgstr ""
+
+#: VolumeControl.qml:125
+#, kde-format
+msgctxt "Tooltip for unmute button in volume control popup"
+msgid "Unmute"
+msgstr ""
+
+#: VolumeControl.qml:126
+#, kde-format
+msgctxt "Tooltip for mute button in volume control popup"
+msgid "Mute"
+msgstr ""

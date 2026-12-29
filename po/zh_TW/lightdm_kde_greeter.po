@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-29 01:01+0000\n"
 "PO-Revision-Date: 2026-11-03 20:35+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -37,12 +37,12 @@ msgstr "%1%"
 msgid "Battery at %1%"
 msgstr "電量 %1%"
 
-#: accessibility.cpp:76
+#: accessibility.cpp:91
 #, kde-format
 msgid "Screen reading service failed to start."
 msgstr "螢幕閱讀器服務啟動失敗。"
 
-#: accessibility.cpp:166
+#: accessibility.cpp:181
 #, kde-format
 msgid "Screen reading service not found."
 msgstr "找不到螢幕閱讀器服務。"

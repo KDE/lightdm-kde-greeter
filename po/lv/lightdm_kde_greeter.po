@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"POT-Creation-Date: 2026-12-29 01:01+0000\n"
 "PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -39,12 +39,12 @@ msgstr "%1 %"
 msgid "Battery at %1%"
 msgstr "Baterijas līmenis: %1 %"
 
-#: accessibility.cpp:76
+#: accessibility.cpp:91
 #, kde-format
 msgid "Screen reading service failed to start."
 msgstr "Neizdevās palaist ekrāna lasīšanas pakalpojumu."
 
-#: accessibility.cpp:166
+#: accessibility.cpp:181
 #, kde-format
 msgid "Screen reading service not found."
 msgstr "Ekrāna lasīšanas pakalpojums nav atrasts."
