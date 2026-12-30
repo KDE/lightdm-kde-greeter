@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 01:01+0000\n"
-"PO-Revision-Date: 2026-10-16 08:47+0200\n"
+"PO-Revision-Date: 2026-12-29 09:43+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -215,7 +215,7 @@ msgstr "Teclat virtual"
 #, kde-format
 msgctxt "Label for the volume control button"
 msgid "Volume"
-msgstr ""
+msgstr "Volum"
 
 #: VolumeControl.qml:53
 #, kde-format
@@ -223,7 +223,7 @@ msgctxt ""
 "This text is not displayed on screen - it is sent to the screen reader when "
 "volume is changed using a media key."
 msgid "Volume %1%"
-msgstr ""
+msgstr "Volum %1%"
 
 #: VolumeControl.qml:64
 #, kde-format
@@ -231,16 +231,16 @@ msgctxt ""
 "This text is not displayed on screen - it is sent to the screen reader when "
 "unmuted using a media key."
 msgid "Unmuted, volume %1%"
-msgstr ""
+msgstr "Amb so, volum %1%"
 
 #: VolumeControl.qml:125
 #, kde-format
 msgctxt "Tooltip for unmute button in volume control popup"
 msgid "Unmute"
-msgstr ""
+msgstr "Activa el so"
 
 #: VolumeControl.qml:126
 #, kde-format
 msgctxt "Tooltip for mute button in volume control popup"
 msgid "Mute"
-msgstr ""
+msgstr "Silencia"

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lightdm-kde-greeter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 01:01+0000\n"
-"PO-Revision-Date: 2026-10-16 12:39+0200\n"
+"PO-Revision-Date: 2026-12-29 14:43+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: AccessibilityButton.qml:40
 #, kde-format
@@ -209,7 +209,7 @@ msgstr "Virtueel toetsenbord"
 #, kde-format
 msgctxt "Label for the volume control button"
 msgid "Volume"
-msgstr ""
+msgstr "Volume"
 
 #: VolumeControl.qml:53
 #, kde-format
@@ -217,7 +217,7 @@ msgctxt ""
 "This text is not displayed on screen - it is sent to the screen reader when "
 "volume is changed using a media key."
 msgid "Volume %1%"
-msgstr ""
+msgstr "Volume %1%"
 
 #: VolumeControl.qml:64
 #, kde-format
@@ -225,16 +225,16 @@ msgctxt ""
 "This text is not displayed on screen - it is sent to the screen reader when "
 "unmuted using a media key."
 msgid "Unmuted, volume %1%"
-msgstr ""
+msgstr "Uit gedempt, volume %1%"
 
 #: VolumeControl.qml:125
 #, kde-format
 msgctxt "Tooltip for unmute button in volume control popup"
 msgid "Unmute"
-msgstr ""
+msgstr "Dempen opheffen"
 
 #: VolumeControl.qml:126
 #, kde-format
 msgctxt "Tooltip for mute button in volume control popup"
 msgid "Mute"
-msgstr ""
+msgstr "Dempen"
